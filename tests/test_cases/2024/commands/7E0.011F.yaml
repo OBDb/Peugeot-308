@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RUNTM: 420
   response: 7E804411F01A4
+- expected_values:
+    RUNTM: 460
+  response: 7E804411F01CC

@@ -10,5 +10,5 @@ test_cases:
     308_ATMOSPHERIC_P: 12284
   response: 6880562D4652FFC
 - expected_values:
-    308_ATMOSPHERIC_P: 12559
-  response: 6880562D465310F
+    308_ATMOSPHERIC_P: 12963
+  response: 6880562D46532A3

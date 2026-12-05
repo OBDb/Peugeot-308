@@ -1,6 +1,9 @@
 command_id: 6A9.689.22D75B|fc=1
 test_cases:
 - expected_values:
+    308_NUM_ACTIVATIONS_GEAR_7: 17020
+  response: 6890762D75B0000427C
+- expected_values:
     308_NUM_ACTIVATIONS_GEAR_7: 17715
   response: 6890762D75B00004533
 - expected_values:

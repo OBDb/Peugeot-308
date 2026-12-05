@@ -1,8 +1,8 @@
 command_id: 6A8.688.22D435|fc=1
 test_cases:
 - expected_values:
-    308_COMPUTER_T: 43
-  response: 6880562D435002B
+    308_COMPUTER_T: 41
+  response: 6880562D4350029
 - expected_values:
     308_COMPUTER_T: 85
   response: 6880562D4350055

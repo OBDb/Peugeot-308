@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     308_NUM_ACTIVATIONS_C4: 531970
   response: 6890762D75900081E02
+- expected_values:
+    308_NUM_ACTIVATIONS_C4: 1802463
+  response: 6890762D759001B80DF

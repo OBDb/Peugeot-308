@@ -1,11 +1,11 @@
 command_id: 6A9.689.22D742|fc=1
 test_cases:
 - expected_values:
+    308_NUM_ACTIVATIONS_C1: 31501
+  response: 6890762D74200007B0D
+- expected_values:
     308_NUM_ACTIVATIONS_C1: 79706
   response: 6890762D7420001375A
-- expected_values:
-    308_NUM_ACTIVATIONS_C1: 79969
-  response: 6890762D74200013861
 - expected_values:
     308_NUM_ACTIVATIONS_C1: 79995
   response: 6890762D7420001387B

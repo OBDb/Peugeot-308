@@ -4,6 +4,10 @@ test_cases:
     308_REAR_WINDOWS_LOCK_LED: 'Off'
   response: 6520562DBF40000
 - expected_values:
+    308_REAR_WINDOWS_LOCK_LED: 'On'
+    308_WINDOWS_ALLOWED: Front only
+  response: 6520562DBF40102
+- expected_values:
     308_REAR_WINDOWS_LOCK_LED: 'Off'
     308_WINDOWS_ALLOWED: Front and rear
   response: 6520562DBF40200
