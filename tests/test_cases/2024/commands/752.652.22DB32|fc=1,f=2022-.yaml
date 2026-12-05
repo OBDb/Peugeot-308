@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     308_ACC_ACTIVE: 0
   response: 6520462DB3200
+- expected_values:
+    308_ACC_ACTIVE: 1
+  response: 6520462DB3201

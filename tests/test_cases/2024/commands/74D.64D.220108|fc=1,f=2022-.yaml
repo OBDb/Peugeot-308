@@ -1,6 +1,9 @@
 command_id: 74D.64D.220108|fc=1,f=2022-
 test_cases:
 - expected_values:
+    308_SHIFTER_LEVER_MOVES: 4639
+  response: 64D076201080000121F
+- expected_values:
     308_SHIFTER_LEVER_MOVES: 21715
   response: 64D07620108000054D3
 - expected_values:

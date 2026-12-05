@@ -4,6 +4,9 @@ test_cases:
     308_NUM_ACTIVATIONS_P: 4819
   response: 6890762D758000012D3
 - expected_values:
+    308_NUM_ACTIVATIONS_P: 4820
+  response: 6890762D758000012D4
+- expected_values:
     308_NUM_ACTIVATIONS_P: 12293
   response: 6890762D75800003005
 - expected_values:

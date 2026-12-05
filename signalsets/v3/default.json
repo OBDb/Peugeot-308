@@ -1348,7 +1348,7 @@
   "signals": [
     {"id": "308_ACC_ACTIVE", "path": "Cruise control", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Adaptive cruise control activated?"}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DB34"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DB34"}, "freq": 1, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "308_ACC_SPEED", "path": "Cruise control", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Adaptive cruise regulation speed"}
   ]},
@@ -1489,7 +1489,7 @@
   "signals": [
     {"id": "308_CC_REQUEST", "path": "Cruise control", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Cruise control activation requested?"}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DCC0"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DCC0"}, "freq": 1, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "308_CC_SETPOINT", "path": "Cruise control", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Speed control setpoint"}
   ]}

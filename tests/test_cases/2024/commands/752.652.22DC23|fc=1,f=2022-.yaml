@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     308_ACC_RADAR_STATE: Unavailable
   response: 6520462DC2300
+- expected_values:
+    308_ACC_RADAR_STATE: Holding speed
+  response: 6520462DC2303

@@ -23,6 +23,9 @@ test_cases:
   response: 6520562DB0A002F
 - expected_values:
     308_HORN: 0
+  response: 6520562DB0A003A
+- expected_values:
+    308_HORN: 0
   response: 6520562DB0A003F
 - expected_values:
     308_HORN: 0
