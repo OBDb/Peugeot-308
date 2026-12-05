@@ -1,6 +1,9 @@
 command_id: 6A9.689.22D745|fc=1
 test_cases:
 - expected_values:
+    308_NUM_ACTIVATIONS_B1: 47013
+  response: 6890762D7450000B7A5
+- expected_values:
     308_NUM_ACTIVATIONS_B1: 93914
   response: 6890762D74500016EDA
 - expected_values:
