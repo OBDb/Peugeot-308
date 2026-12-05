@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     308_ODO_6A9: 38912
   response: 6890662D802009800
+- expected_values:
+    308_ODO_6A9: 68896
+  response: 6890662D802010D20

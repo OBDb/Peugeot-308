@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     308_CTRL_CURRENT_P_B2: 470
   response: 6890462D6222F
+- expected_values:
+    308_CTRL_CURRENT_P_B2: 760
+  response: 6890462D6224C
