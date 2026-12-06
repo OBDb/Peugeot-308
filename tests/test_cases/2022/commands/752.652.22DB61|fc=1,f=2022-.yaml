@@ -1,0 +1,14 @@
+command_id: 752.652.22DB61|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_DRIVE_MODE: 'Hybrid'
+  response: 6520462DB6109
+- expected_values:
+    308_DRIVE_MODE: 'Electric'
+  response: 6520462DB6107
+- expected_values:
+    308_DRIVE_MODE: 'Sport'
+  response: 6520462DB6101
+- expected_values:
+    308_DRIVE_MODE: 'Normal'
+  response: 6520462DB6100

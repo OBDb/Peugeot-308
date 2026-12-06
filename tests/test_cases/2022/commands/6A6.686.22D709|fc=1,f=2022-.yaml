@@ -1,0 +1,11 @@
+command_id: 6A6.686.22D709|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_ICE_STATE: 'Stopped'
+  response: 6860462D70904
+- expected_values:
+    308_ICE_STATE: 'Running'
+  response: 6860462D70903
+- expected_values:
+    308_ICE_STATE: 'Off'
+  response: 6860462D70901

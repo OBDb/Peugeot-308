@@ -1,0 +1,8 @@
+command_id: 752.652.22DB64|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_EPS_MODE: 'Normal'
+  response: 6520462DB6400
+- expected_values:
+    308_EPS_MODE: 'Sport'
+  response: 6520462DB6401

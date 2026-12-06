@@ -1,0 +1,5 @@
+command_id: 752.652.22DCD2|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_DRIVE_SELECTOR_VOLT: 3783
+  response: 6520562DCD20EC7
