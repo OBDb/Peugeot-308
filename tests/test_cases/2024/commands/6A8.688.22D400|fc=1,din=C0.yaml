@@ -4,8 +4,8 @@ test_cases:
     308_RPM: 0
   response: 6880562D4000000
 - expected_values:
-    308_RPM: 2047
-  response: 6880562D40007FF
+    308_RPM: 1791
+  response: 6880562D40006FF
 - expected_values:
     308_RPM: 4174
   response: 6880562D400104E
