@@ -1,0 +1,5 @@
+command_id: 752.652.22DCAF|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_ENG_OIL_P_ALERT: 'Inactive'
+  response: 6520462DCAF02

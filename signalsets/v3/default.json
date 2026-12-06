@@ -1457,6 +1457,22 @@
   "signals": [
     {"id": "308_REAR_FOG", "path": "Lights", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Rear fog light on?"}
   ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA0"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_FUEL_GAUGE_R", "path": "Fuel", "fmt": { "len": 16, "max": 65535, "unit": "ohms" }, "name": "Fuel gauge resistance"}
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA1"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_FUEL_LVL_MEAS", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level measured"}
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA8"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_FUEL_LVL", "path": "Fuel", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Fuel level shown to the driver", "suggestedMetric": "fuelTankLevel"}
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA9"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_FUEL_LVL_CALC", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level calculated"}
+  ]},
 { "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBAD"}, "freq": 0.5, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "308_BRAKE_SW", "path": "Brakes", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Brake pedal pressed (main switch)?"}
@@ -1527,6 +1543,25 @@
           "1": { "description": "R", "value": "R" },
           "2": { "description": "N", "value": "N" },
           "3": { "description": "D", "value": "D" }
+        }}
+    }
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DC9B"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_ENG_OIL_LVL_MEAS", "path": "Engine", "fmt": { "len": 8, "max": 255, "nullmax": 253, "unit": "percent" }, "name": "Engine oil level measured", "description": "Only read with the engine stopped, as no value (0xFF); scale assumed like 308_ENG_OIL_LVL_AVG."}
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DCA2"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_ENG_OIL_LVL_SHOWN", "path": "Engine", "fmt": { "len": 8, "max": 255, "nullmax": 253, "unit": "percent" }, "name": "Engine oil level shown to the driver", "description": "Only read with the engine stopped, as no value (0xFD); scale assumed like 308_ENG_OIL_LVL_AVG."}
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DCAE"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_ENG_OIL_LVL_AVG", "path": "Engine", "fmt": { "len": 8, "max": 255, "nullmax": 253, "unit": "percent" }, "name": "Engine oil level, average"}
+  ]},
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DCAF"}, "freq": 1, "filter": { "from": 2022 },
+  "signals": [
+    {"id": "308_ENG_OIL_P_ALERT", "path": "Engine", "name": "Engine oil pressure alert", "description": "Only the inactive value has been seen.", "fmt": {"len": 8, "map": {
+          "2": { "description": "Inactive", "value": "Inactive" }
         }}
     }
   ]},
