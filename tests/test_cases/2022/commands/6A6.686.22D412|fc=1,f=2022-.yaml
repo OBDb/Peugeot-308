@@ -1,0 +1,8 @@
+command_id: 6A6.686.22D412|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_TRACTION_STATE: 'Active'
+  response: 6860462D41201
+- expected_values:
+    308_TRACTION_STATE: 'Inactive'
+  response: 6860462D41204
