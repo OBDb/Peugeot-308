@@ -4,8 +4,8 @@ test_cases:
     308_VSS_6A8: 0
   response: 6880562D4020000
 - expected_values:
-    308_VSS_6A8: 103.98438
-  response: 6880562D40233FE
+    308_VSS_6A8: 53.98438
+  response: 6880562D4021AFE
 - expected_values:
     308_VSS_6A8: 132.89844
   response: 6880562D4024273
