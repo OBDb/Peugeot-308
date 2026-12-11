@@ -1,0 +1,8 @@
+command_id: 6C8.628.22D447|e=48,fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_SWC_WHEEL_PUSH: 1
+  response: 628480462D447C0
+- expected_values:
+    308_SWC_WHEEL_PUSH: 0
+  response: 628480462D44780

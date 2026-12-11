@@ -1,0 +1,5 @@
+command_id: 752.652.22DCA2|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_ENG_OIL_LVL_SHOWN: null
+  response: 6520462DCA2FD

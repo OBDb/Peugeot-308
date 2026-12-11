@@ -1,0 +1,5 @@
+command_id: 752.652.22DBA9|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_FUEL_LVL_CALC: 34.27
+  response: 6520562DBA90D63
