@@ -1,0 +1,8 @@
+command_id: 752.652.22DBA0|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_FUEL_GAUGE_R: 52
+  response: 6520562DBA00034
+- expected_values:
+    308_FUEL_GAUGE_R: 175
+  response: 6520562DBA000AF

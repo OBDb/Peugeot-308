@@ -1,0 +1,8 @@
+command_id: 752.652.22DCAE|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_ENG_OIL_LVL_AVG: 88
+  response: 6520462DCAE58
+- expected_values:
+    308_ENG_OIL_LVL_AVG: null
+  response: 6520462DCAEFF

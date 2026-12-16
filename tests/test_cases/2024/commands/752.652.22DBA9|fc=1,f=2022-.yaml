@@ -1,0 +1,11 @@
+command_id: 752.652.22DBA9|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_FLI_CALC: 39.71
+  response: 6520562DBA90F83
+- expected_values:
+    308_FLI_CALC: 40.82
+  response: 6520562DBA90FF2
+- expected_values:
+    308_FLI_CALC: 41
+  response: 6520562DBA91004
