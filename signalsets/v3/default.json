@@ -8,7 +8,7 @@
     { "hdr": "752",              "rax": "652", "type": "bodyControl" }
   ],
   "commands": [
-{ "hdr": "6A6", "rax": "686", "fcm1": true, "cmd": {"22": "D412"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "D412"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
     {"id": "308_TRACTION_STATE", "path": "Engine", "name": "Hybrid traction chain state", "fmt": {"len": 8, "map": {
           "1": { "description": "Active",   "value": "Active" },
@@ -16,7 +16,7 @@
         }}
     }
   ]},
-{ "hdr": "6A6", "rax": "686", "fcm1": true, "cmd": {"22": "D709"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "D709"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
     {"id": "308_ICE_STATE", "path": "Engine", "name": "Petrol engine state", "description": "Running = the petrol engine turns. Stopped = car on (ready) with the engine stopped; Off = car switched off.", "fmt": {"len": 8, "map": {
           "1": { "description": "Off",     "value": "Off" },
@@ -1318,7 +1318,7 @@
   "signals": [
     {"id": "308_STEERING_RATE", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Steering wheel rotation speed", "description": "Zero when still; scale unknown."}
   ]},
-{ "hdr": "6C8", "rax": "628", "eax": "48", "fcm1": true, "cmd": {"22": "D447"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "6C8", "rax": "628", "eax": "48", "fcm1": true, "dbg": true, "cmd": {"22": "D447"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
     {"id": "308_SWC_WHEEL_PUSH", "path": "Control", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "noyes" }, "name": "Steering wheel scroll wheel pressed?"}
   ]},
@@ -1506,7 +1506,7 @@
         }}
     }
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DB61"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DB61"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
     {"id": "308_DRIVE_MODE", "path": "Control", "name": "Drive mode shown to the driver", "description": "Normal is read with the car off.", "fmt": {"len": 8, "map": {
           "0": { "description": "Normal",   "value": "Normal" },
@@ -1518,7 +1518,7 @@
   ]},
 { "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DB62"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_DRIVE_MODE_USED", "path": "Control", "name": "Drive mode used by the dynamic driving function", "description": "Located by Diagbox's poll order; only Sport sets it.", "fmt": {"len": 8, "map": {
+    {"id": "308_DRIVE_MODE_USED", "path": "Control", "name": "Drive mode used by the dynamic driving function", "description": "Only Sport sets it.", "fmt": {"len": 8, "map": {
           "0": { "description": "Normal", "value": "Normal" },
           "1": { "description": "Sport",  "value": "Sport" }
         }}
@@ -1526,7 +1526,7 @@
   ]},
 { "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DB64"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_EPS_MODE", "path": "Control", "name": "Power steering drive mode", "description": "Located by Diagbox's poll order; only Sport sets it.", "fmt": {"len": 8, "map": {
+    {"id": "308_EPS_MODE", "path": "Control", "name": "Power steering drive mode", "description": "Only Sport sets it.", "fmt": {"len": 8, "map": {
           "0": { "description": "Normal", "value": "Normal" },
           "1": { "description": "Sport",  "value": "Sport" }
         }}
@@ -1568,21 +1568,21 @@
   "signals": [
     {"id": "308_REAR_FOG", "path": "Lights", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Rear fog light on?"}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA0"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DBA0"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
     {"id": "308_FUEL_GAUGE_R", "path": "Fuel", "fmt": { "len": 16, "max": 65535, "unit": "ohms" }, "name": "Fuel gauge resistance"}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA1"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DBA1"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_FUEL_LVL_MEAS", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level measured"}
+    {"id": "308_FLI_MEAS", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level measured"}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA8"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DBA8"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_FUEL_LVL", "path": "Fuel", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Fuel level shown to the driver", "suggestedMetric": "fuelTankLevel"}
+    {"id": "308_FLI", "path": "Fuel", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Fuel level shown to the driver", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBA9"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DBA9"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_FUEL_LVL_CALC", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level calculated"}
+    {"id": "308_FLI_CALC", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level calculated"}
   ]},
 { "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DBAD"}, "freq": 0.5, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -1665,13 +1665,13 @@
   "signals": [
     {"id": "308_ENG_OIL_LVL_SHOWN", "path": "Engine", "fmt": { "len": 8, "max": 255, "nullmax": 253, "unit": "percent" }, "name": "Engine oil level shown to the driver", "description": "Only read with the engine stopped, as no value (0xFD); scale assumed like 308_ENG_OIL_LVL_AVG."}
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DCAE"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DCAE"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
     {"id": "308_ENG_OIL_LVL_AVG", "path": "Engine", "fmt": { "len": 8, "max": 255, "nullmax": 253, "unit": "percent" }, "name": "Engine oil level, average"}
   ]},
 { "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DCAF"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_ENG_OIL_P_ALERT", "path": "Engine", "name": "Engine oil pressure alert", "description": "Only the inactive value has been seen.", "fmt": {"len": 8, "map": {
+    {"id": "308_EOP_ALERT", "path": "Engine", "name": "Engine oil pressure alert", "description": "Only the inactive value has been seen.", "fmt": {"len": 8, "map": {
           "2": { "description": "Inactive", "value": "Inactive" }
         }}
     }
@@ -1690,7 +1690,7 @@
   ]},
 { "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DCD2"}, "freq": 1, "filter": { "from": 2022 },
   "signals": [
-    {"id": "308_DRIVE_SELECTOR_VOLT", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Drive mode selector input voltage"}
+    {"id": "308_DRIVE_SEL_V", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Drive mode selector input voltage"}
   ]}
 ]
 }
