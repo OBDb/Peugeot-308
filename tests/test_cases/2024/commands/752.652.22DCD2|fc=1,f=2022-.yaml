@@ -1,0 +1,8 @@
+command_id: 752.652.22DCD2|fc=1,f=2022-
+test_cases:
+- expected_values:
+    308_DRIVE_SEL_V: 3757
+  response: 6520562DCD20EAD
+- expected_values:
+    308_DRIVE_SEL_V: 3795
+  response: 6520562DCD20ED3
