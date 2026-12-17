@@ -1,6 +1,15 @@
 command_id: 752.652.22DBA8|fc=1,f=2022-
 test_cases:
 - expected_values:
+    308_FLI: 69
+  response: 6520462DBA845
+- expected_values:
+    308_FLI: 70
+  response: 6520462DBA846
+- expected_values:
+    308_FLI: 71
+  response: 6520462DBA847
+- expected_values:
     308_FLI: 79
   response: 6520462DBA84F
 - expected_values:
