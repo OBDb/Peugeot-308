@@ -4,5 +4,5 @@ test_cases:
     308_FUEL_GAUGE_R: 52
   response: 6520562DBA00034
 - expected_values:
-    308_FUEL_GAUGE_R: 175
-  response: 6520562DBA000AF
+    308_FUEL_GAUGE_R: 253
+  response: 6520562DBA000FD

@@ -4,5 +4,8 @@ test_cases:
     308_NUM_GEAR_ENGAGEMENTS_3: 38121
   response: 6890762D749000094E9
 - expected_values:
+    308_NUM_GEAR_ENGAGEMENTS_3: 38900
+  response: 6890762D749000097F4
+- expected_values:
     308_NUM_GEAR_ENGAGEMENTS_3: 63789
   response: 6890762D7490000F92D

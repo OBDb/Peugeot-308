@@ -10,8 +10,11 @@ test_cases:
     308_DATE: 1214464
   response: 6880762D4CA00B95000
 - expected_values:
-    308_DATE: 1217338
-  response: 6880762D4CA00B9C044
-- expected_values:
     308_DATE: 6396340.9
   response: 6880762D4CA03D00111
+- expected_values:
+    308_DATE: 8215133.1
+  response: 6880762D4CA04E587A3
+- expected_values:
+    308_DATE: 8217103
+  response: 6880762D4CA04E5D496

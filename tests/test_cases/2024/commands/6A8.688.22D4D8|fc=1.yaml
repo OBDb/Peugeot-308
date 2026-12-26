@@ -4,6 +4,9 @@ test_cases:
     308_CNT_NUM_RE: 1150
   response: 6880562D4D8047E
 - expected_values:
+    308_CNT_NUM_RE: 1169
+  response: 6880562D4D80491
+- expected_values:
     308_CNT_NUM_RE: 1562
   response: 6880562D4D8061A
 - expected_values:

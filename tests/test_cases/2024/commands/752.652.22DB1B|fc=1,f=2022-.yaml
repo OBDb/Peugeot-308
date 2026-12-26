@@ -4,5 +4,8 @@ test_cases:
     308_ACC_TIME_GAP: 1
   response: 6520462DB1B0A
 - expected_values:
+    308_ACC_TIME_GAP: 1.5
+  response: 6520462DB1B0F
+- expected_values:
     308_ACC_TIME_GAP: null
   response: 6520462DB1B3E

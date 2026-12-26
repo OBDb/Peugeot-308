@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     308_NUM_SHIFT_SOLENOID_OPERATED_SC4: 9579
   response: 6890762D7540000256B
+- expected_values:
+    308_NUM_SHIFT_SOLENOID_OPERATED_SC4: 9803
+  response: 6890762D7540000264B
