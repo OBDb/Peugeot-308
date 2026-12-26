@@ -1,8 +1,8 @@
 command_id: 6A9.689.22D74B|fc=1
 test_cases:
 - expected_values:
-    308_NUM_GEAR_ENGAGEMENTS_5: 34554
-  response: 6890762D74B000086FA
+    308_NUM_GEAR_ENGAGEMENTS_5: 28233
+  response: 6890762D74B00006E49
 - expected_values:
     308_NUM_GEAR_ENGAGEMENTS_5: 34559
   response: 6890762D74B000086FF

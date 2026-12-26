@@ -4,6 +4,12 @@ test_cases:
     CLR_TIME: 5467
   response: 7E804414E155B
 - expected_values:
+    CLR_TIME: 6729
+  response: 7E804414E1A49
+- expected_values:
+    CLR_TIME: 6744
+  response: 7E804414E1A58
+- expected_values:
     CLR_TIME: 23046
   response: 7E804414E5A06
 - expected_values:

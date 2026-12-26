@@ -1,14 +1,14 @@
 command_id: 752.652.22DC24|fc=1,f=2022-
 test_cases:
 - expected_values:
-    308_ACC_TARGET_DIST: 2.5
-  response: 6520562DC240006
+    308_ACC_TARGET_DIST: 1.25
+  response: 6520562DC240001
 - expected_values:
-    308_ACC_TARGET_DIST: 63.5
-  response: 6520562DC2400FA
+    308_ACC_TARGET_DIST: 64.25
+  response: 6520562DC2400FD
 - expected_values:
-    308_ACC_TARGET_DIST: 68.5
-  response: 6520562DC24010E
+    308_ACC_TARGET_DIST: 65.5
+  response: 6520562DC240102
 - expected_values:
     308_ACC_TARGET_DIST: null
   response: 6520562DC2403FE

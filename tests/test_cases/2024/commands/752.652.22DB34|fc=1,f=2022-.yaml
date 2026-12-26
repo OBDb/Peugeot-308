@@ -1,8 +1,20 @@
 command_id: 752.652.22DB34|fc=1,f=2022-
 test_cases:
 - expected_values:
+    308_ACC_SPEED: 54
+  response: 6520462DB3436
+- expected_values:
+    308_ACC_SPEED: 84
+  response: 6520462DB3454
+- expected_values:
     308_ACC_SPEED: 104
   response: 6520462DB3468
+- expected_values:
+    308_ACC_SPEED: 107
+  response: 6520462DB346B
+- expected_values:
+    308_ACC_SPEED: 112
+  response: 6520462DB3470
 - expected_values:
     308_ACC_SPEED: null
   response: 6520462DB34FF

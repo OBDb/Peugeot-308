@@ -4,8 +4,8 @@ test_cases:
     308_NUM_ACTIVATIONS_GEAR_7: 17020
   response: 6890762D75B0000427C
 - expected_values:
+    308_NUM_ACTIVATIONS_GEAR_7: 17356
+  response: 6890762D75B000043CC
+- expected_values:
     308_NUM_ACTIVATIONS_GEAR_7: 17715
   response: 6890762D75B00004533
-- expected_values:
-    308_NUM_ACTIVATIONS_GEAR_7: 17822
-  response: 6890762D75B0000459E
