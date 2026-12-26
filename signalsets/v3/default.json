@@ -1657,7 +1657,7 @@
         }}
     }
   ]},
-{ "hdr": "752", "rax": "652", "fcm1": true, "dbg": true, "cmd": {"22": "DC9B"}, "freq": 1, "filter": { "from": 2022 },
+{ "hdr": "752", "rax": "652", "fcm1": true, "cmd": {"22": "DC9B"}, "freq": 1, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "308_ENG_OIL_LVL_MEAS", "path": "Engine", "fmt": { "len": 8, "max": 255, "nullmax": 253, "unit": "percent" }, "name": "Engine oil level measured", "description": "Only read with the engine stopped, as no value (0xFF); scale assumed like 308_ENG_OIL_LVL_AVG."}
   ]},
